@@ -14,7 +14,7 @@ The same product is bought at different prices and sold on Ozon and Wildberries 
 2. **How profit changes.** Add a purchase or a sale, and the figures update at once.
 3. **A backdated change.** Delete the first purchase in the journal: the cost of later sales is recalculated. Selling more than you have in stock triggers a warning.
 
-The data is fictional. Changes stay in your browser, and the «Сбросить» (Reset) button restores the original set.
+This is a demo, so change anything you like. Changes stay in your browser, and the «Сбросить» (Reset) button restores the original set.
 
 ## Inside
 
